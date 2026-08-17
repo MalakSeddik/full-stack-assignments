@@ -3,10 +3,6 @@
   "WorkspaceRootPath": "C:\\Users\\LENOVO\\source\\repos\\Assignment_1\\Assignment_4\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{92E7EEE2-2909-28DC-25DD-33558F5B8EE8}|TaskApi\\TaskApi.csproj|c:\\users\\lenovo\\source\\repos\\assignment_1\\assignment_4\\taskapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{92E7EEE2-2909-28DC-25DD-33558F5B8EE8}|TaskApi\\TaskApi.csproj|solutionrelative:taskapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{92E7EEE2-2909-28DC-25DD-33558F5B8EE8}|TaskApi\\TaskApi.csproj|c:\\users\\lenovo\\source\\repos\\assignment_1\\assignment_4\\taskapi\\middleware\\apiversionheadersmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{92E7EEE2-2909-28DC-25DD-33558F5B8EE8}|TaskApi\\TaskApi.csproj|solutionrelative:taskapi\\middleware\\apiversionheadersmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -34,11 +30,15 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 1,
           "Children": [
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "ApiVersionHeadersMiddleware.cs",
               "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\Assignment_1\\Assignment_4\\TaskApi\\Middleware\\ApiVersionHeadersMiddleware.cs",
               "RelativeDocumentMoniker": "TaskApi\\Middleware\\ApiVersionHeadersMiddleware.cs",
@@ -51,7 +51,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "TasksV2Controller.cs",
               "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\Assignment_1\\Assignment_4\\TaskApi\\Controllers\\TasksV2Controller.cs",
               "RelativeDocumentMoniker": "TaskApi\\Controllers\\TasksV2Controller.cs",
@@ -64,7 +64,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "TasksV1Controller.cs",
               "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\Assignment_1\\Assignment_4\\TaskApi\\Controllers\\TasksV1Controller.cs",
               "RelativeDocumentMoniker": "TaskApi\\Controllers\\TasksV1Controller.cs",
@@ -77,7 +77,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "ITaskService.cs",
               "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\Assignment_1\\Assignment_4\\TaskApi\\Services\\Interfaces\\ITaskService.cs",
               "RelativeDocumentMoniker": "TaskApi\\Services\\Interfaces\\ITaskService.cs",
@@ -90,7 +90,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 4,
               "Title": "TaskItem.cs",
               "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\Assignment_1\\Assignment_4\\TaskApi\\Models\\Entities\\TaskItem.cs",
               "RelativeDocumentMoniker": "TaskApi\\Models\\Entities\\TaskItem.cs",
@@ -100,23 +100,6 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-08-16T20:50:07.75Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\Assignment_1\\Assignment_4\\TaskApi\\Program.cs",
-              "RelativeDocumentMoniker": "TaskApi\\Program.cs",
-              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\Assignment_1\\Assignment_4\\TaskApi\\Program.cs",
-              "RelativeToolTip": "TaskApi\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-16T20:47:35.225Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             }
           ]
         }
